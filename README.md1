@@ -1,0 +1,17 @@
+# Student Management CRUD (Day 20)
+
+Full-stack Student Management application built with **Spring Boot**, **React (Vite)**, and **MySQL**.
+
+## Repository Structure Note
+Files were uploaded directly via the GitHub web interface, so frontend, backend, configuration, and SQL files are currently placed at the repository root rather than nested `backend/` and `frontend/` folders.
+
+## Included Files
+- **Backend (Spring Boot / Maven):** `pom.xml`, `application.properties`, `DemoApplication.java`, `HelloController.java`, `StudentController.java`, `Student.java`, `StudentRepository.java`, `StudentService.java`
+- **Frontend (React + Vite):** `package.json`, `package-lock.json`, `index.html`, `vite.config.js`, `App.jsx`, `App.css`, `index.css`, `main.jsx`, `studentApi.js`, `hero.png`, `react.svg`, `vite.svg`
+- **Database:** `Day15sql.sql`
+
+## Local Setup
+1. **Database:** Import `Day15sql.sql` into MySQL and verify credentials in `application.properties`.
+2. **Backend:** Run the Spring Boot application (`DemoApplication.java`) on port `8080`.
+3. **Frontend:** Run `npm install` and `npm run dev` inside your local `student-frontend` folder.
+4.
