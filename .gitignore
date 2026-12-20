@@ -1,0 +1,22 @@
+﻿# Maven / Spring Boot
+demo/target/
+**/target/
+.mvn/
+!**/src/**/pom.xml
+!**/src/**/mvnw
+!**/src/**/mvnw.cmd
+
+# Node / React (Vite)
+**/node_modules/
+**/dist/
+*.local
+
+# IDE & OS
+.vscode/
+.idea/
+*.DS_Store
+Thumbs.db
+
+# Local DB / secrets
+application-local.properties
+.env
